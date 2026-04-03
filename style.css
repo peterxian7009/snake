@@ -1,0 +1,29 @@
+body {
+    display: flex; flex-direction: column; align-items: center;
+    background-color: #eef2f3; margin: 0; height: 100vh;
+    font-family: "Microsoft JhengHei", sans-serif;
+    touch-action: none; overflow: hidden;
+}
+
+#ui { margin-top: 20px; text-align: center; z-index: 10; }
+
+.score-board {
+    font-size: 24px; color: #2d5a27; font-weight: bold;
+    background: white; padding: 5px 20px; border-radius: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+#game-container {
+    margin-top: 20px; position: relative;
+    border: 8px solid #a3d139; border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+canvas { background-color: #fff; display: block; }
+
+#menu { margin: 15px; }
+select, button {
+    padding: 8px 15px; font-size: 16px; border-radius: 5px;
+    border: 1px solid #ccc; cursor: pointer;
+}
+button { background-color: #a3d139; color: white; border: none; font-weight: bold; }

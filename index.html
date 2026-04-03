@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>胖胖毛線蟲</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ui">
+        <h1>胖胖毛線蟲</h1>
+        <div class="score-board">目前體重: <span id="score">0</span> kg</div>
+        
+        <div id="menu">
+            <label for="difficulty">初始難度：</label>
+            <select id="difficulty">
+                <option value="200">輕鬆 (慢)</option>
+                <option value="150" selected>普通 (中)</option>
+                <option value="100">挑戰 (快)</option>
+            </select>
+            <button id="startBtn">開始遊戲</button>
+        </div>
+    </div>
+
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
